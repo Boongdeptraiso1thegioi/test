@@ -20,12 +20,12 @@ until getgenv().LoadUi and getgenv().IslandCaller and getgenv().SettingManager
 
 local Title = "BANANA HUB" .. (getgenv().Premium and " [Premium]" or "")
 local SubTitle = "Version 2.02"
-local Fluent = loadstring(game:HttpGet("https://raw.githubusercontent.com/dawid-scripts/Fluent/main/main.lua"))()
+local Fluent = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
 local UiSetting = Fluent.Options
 local IslandCaller = IslandCaller or getgenv().IslandCaller
 local SettingManager = getgenv().SettingManager 
 
-local Window = getgenv().Window or Fluent:CreateWindow({
+local Window = Fluent:CreateWindow({
     Title = Title,
     SubTitle = "By DUCZ",
     TabWidth = 160,
@@ -471,10 +471,6 @@ print("UI Loaded Successfully!")
 -- - UI setup + config
 -- - UI builder
 -- - Ready for core logic integration
-	else
-		game.ReplicatedStorage.Remotes.CommF_:InvokeServer(a, s, X)
-	end
-end
 getgenv().tablefruitausea3 = {}
 whitelistedfruit = {}
 TableDevilFruit = {}
